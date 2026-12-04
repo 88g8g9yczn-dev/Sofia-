@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1984 | George Orwell</title>
+    <style>
+        body {
+            margin: 0;
+            background: #101214;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            background: #17191b;
+            align-items: center;
+        }
+
+        header h2 {
+            letter-spacing: 4px;
+        }
+
+        header span {
+            color: #e34b43;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #e34b43;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10%;
+            background: linear-gradient(120deg, #101214, #351719);
+        }
+
+        .hero h1 {
+            font-size: 100px;
+            line-height: 0.9;
+        }
+
+        .hero h1 span {
+            color: #e34b43;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 600px;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #e34b43;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            width: fit-content;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h2 {
+            font-size: 40px;
+        }
+
+        .subtitle {
+            color: #e34b43;
+            letter-spacing: 3px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #1c2023;
+            padding: 25px;
+            border: 1px solid #343a3d;
+        }
+
+        .card h3 {
+            color: #e34b43;
+        }
+
+        .card p {
+            color: #aaa;
+        }
+
+        .questions {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .question {
+            background: #1c2023;
+            padding: 20px;
+            border-left: 3px solid #e34b43;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0 20px;
+            background: #1c2023;
+            border: 1px solid #444;
+            color: white;
+        }
+
+        textarea {
+            height: 120px;
+        }
+
+        button {
+            padding: 15px 25px;
+            background: #e34b43;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .review {
+            background: #1c2023;
+            padding: 20px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #080909;
+            text-align: center;
+            padding: 30px;
+            color: #888;
+        }
+
+        @media(max-width: 750px) {
+            .cards, .questions {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 60px;
+            }
+
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>1984<span>.</span></h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#characters">Characters</a>
+        <a href="#themes">Themes</a>
+        <a href="#discussion">Discussion</a>
+        <a href="#reviews">Reviews</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <p class="subtitle">GEORGE ORWELL · 1949</p>
+    <h1>BIG<br><span>BROTHER</span><br>IS WATCHING.</h1>
+    <p>
+        Enter the world of 1984, where privacy disappears,
+        truth is manipulated and freedom becomes dangerous.
+    </p>
+    <a href="#about" class="button">EXPLORE THE NOVEL</a>
+</div>
+
+<section id="about">
+    <p class="subtitle">01 / INTRODUCTION</p>
+    <h2>About the Novel</h2>
+    <p>
+        1984 is a dystopian novel written by George Orwell in 1949.
+        It describes a society controlled by a powerful government.
+        People are watched every day and cannot freely express
+        their opinions.
+    </p>
+</section>
+
+<section id="characters">
+    <p class="subtitle">02 / CHARACTERS</p>
+    <h2>Main Characters</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Winston Smith</h3>
+            <p>
+                The main character. He works for the government
+                but secretly questions the Party.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Julia</h3>
+            <p>
+                A young woman who secretly rebels against
+                the Party's rules.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Big Brother</h3>
+            <p>
+                The mysterious leader and symbol of
+                government control.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="themes">
+    <p class="subtitle">03 / MAIN IDEAS</p>
+    <h2>Important Themes</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Surveillance</h3>
+            <p>The government watches everyone.</p>
+        </div>
+
+        <div class="card">
+            <h3>Propaganda</h3>
+            <p>Information is changed to control society.</p>
+        </div>
+
+        <div class="card">
+            <h3>Freedom</h3>
+            <p>People lose their right to think independently.</p>
+        </div>
+
+        <div class="card">
+            <h3>Newspeak</h3>
+            <p>A language designed to limit people's thoughts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Doublethink</h3>
+            <p>Accepting two opposite ideas at once.</p>
+        </div>
+
+        <div class="card">
+            <h3>Power</h3>
+            <p>The Party wants complete control over people.</p>
+        </div>
+    </div>
+</section>
+
+<section id="discussion">
+    <p class="subtitle">04 / THINK ABOUT IT</p>
+    <h2>Discussion Questions</h2>
+
+    <div class="questions">
+        <div class="question">
+            Can people be free without privacy?
+        </div>
+
+        <div class="question">
+            Who controls the truth?
+        </div>
+
+        <div class="question">
+            Can governments control people's thoughts?
+        </div>
+
+        <div class="question">
+            Is 1984 relevant to our modern world?
+        </div>
+    </div>
+</section>
+
+<section id="reviews">
+    <p class="subtitle">05 / READER COMMUNITY</p>
+    <h2>Share Your Thoughts</h2>
+
+    <form id="reviewForm">
+        <label>Your Name</label>
+        <input type="text" id="name" required>
+
+        <label>Your Rating</label>
+        <select id="rating">
+            <option>★★★★★</option>
+            <option>★★★★☆</option>
+            <option>★★★☆☆</option>
+            <option>★★☆☆☆</option>
+            <option>★☆☆☆☆</option>
+        </select>
+
+        <label>Your Review</label>
+        <textarea id="comment" required></textarea>
+
+        <button type="submit">PUBLISH REVIEW</button>
+    </form>
+
+    <div id="reviewsList"></div>
+</section>
+
+<footer>
+    1984 · GEORGE ORWELL · READ. QUESTION. THINK.
+</footer>
+
+<script>
+    let reviews = JSON.parse(
+        localStorage.getItem("reviews1984") || "[]"
+    );
+
+    const form = document.getElementById("reviewForm");
+    const list = document.getElementById("reviewsList");
+
+    function showReviews() {
+        list.innerHTML = "";
+
+        reviews.forEach(review => {
+            const div = document.createElement("div");
+            div.className = "review";
+
+            const title = document.createElement("h3");
+            title.textContent = review.name + " " + review.rating;
+
+            const text = document.createElement("p");
+            text.textContent = review.comment;
+
+            div.append(title, text);
+            list.appendChild(div);
+        });
+    }
+
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        reviews.push({
+            name: document.getElementById("name").value,
+            rating: document.getElementById("rating").value,
+            comment: document.getElementById("comment").value
+        });
+
+        localStorage.setItem(
+            "reviews1984",
+            JSON.stringify(reviews)
+        );
+
+        form.reset();
+        showReviews();
+    });
+
+    showReviews();
+</script>
+
+</body>
+</html>
